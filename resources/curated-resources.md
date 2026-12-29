@@ -28,6 +28,7 @@
 | 剪映官方教程 | 剪映 App 内 | 剪辑基础，平台官方 |
 | FFmpeg 官方文档 | ffmpeg.org/documentation.html | 视频渲染/转码，官方 |
 | OBS Studio 官方知识库 | obsproject.com/kb | 录屏/直播，官方 |
+| Muse 生视频技能分类索引（29 个 GitHub 仓库） | 本库 `resources/muse-video-skills.md` | 抖音视频《你的 Muse 生视频可能只开发了 10%》扒取整理：提示词/分镜/动效/卡点/字幕/导出全流水线，逐个核验许可证与风险，2026-12-29 |
 
 ## Agent 自主进化
 
